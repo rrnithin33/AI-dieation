@@ -1,7 +1,4 @@
 
-# AI Dietitian System
-# Author: AI Dietitian Project
-# Requirements: Python 3.x
 
 def calculate_bmi(weight, height):
     height_m = height / 100
@@ -74,7 +71,6 @@ def diet_plan(category):
     return plans.get(category, "No plan available")
 
 
-# Main Program
 print("===== AI Dietitian System =====")
 
 name = input("Enter your name: ")
